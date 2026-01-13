@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+.section {
+  margin-bottom: 40px;
+}
+
+h1, h2, h3 {
+  color: #38bdf8;
+}
+
+.skills {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+  padding: 0;
+}
+
+.project {
+  background: #020617;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 8px;
+}
+
+a {
+  color: #38bdf8;
+  text-decoration: none;
+}
